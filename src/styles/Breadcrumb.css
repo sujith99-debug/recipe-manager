@@ -1,0 +1,128 @@
+/* ===== BREADCRUMB NAVIGATION ===== */
+
+/**
+ * Breadcrumb navigation container
+ * Semantic nav element for page hierarchy
+ * Provides responsive padding and max-width constraint
+ */
+.breadcrumb-nav {
+  padding: 24px 0 0 0;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/**
+ * Breadcrumb list styling
+ * Flex layout for horizontal breadcrumb trail
+ * Uses gap for spacing between items
+ */
+.breadcrumb-list {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin: 0;
+  padding: 0;
+}
+
+/**
+ * Individual breadcrumb item styling
+ * Dynamic styling based on active/last state
+ */
+.breadcrumb-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/**
+ * Breadcrumb item text base styling
+ * Adjusts weight and color based on active state
+ */
+.breadcrumb-item-text {
+  font-weight: 400;
+  color: var(--text-secondary);
+  transition: color 0.2s;
+}
+
+/**
+ * Active/current breadcrumb item styling
+ * Last item in breadcrumb trail with bold text and primary color
+ */
+.breadcrumb-item.active .breadcrumb-item-text {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/**
+ * Breadcrumb separator (slash between items)
+ * Hidden on last item which has no separator
+ */
+.breadcrumb-separator {
+  margin: 0 4px;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+/**
+ * Breadcrumb links styling
+ * Inherits color from parent, can override with hover state
+ */
+.breadcrumb-link {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.breadcrumb-link:hover {
+  color: var(--primary);
+}
+
+/**
+ * Breadcrumb link active/current state
+ * Not a link, just text for current page
+ */
+.breadcrumb-item.active .breadcrumb-link {
+  cursor: default;
+  pointer-events: none;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 768px) {
+  .breadcrumb-nav {
+    padding: 16px 0 0 0;
+  }
+
+  .breadcrumb-list {
+    font-size: 13px;
+    gap: 6px;
+  }
+
+  .breadcrumb-separator {
+    margin: 0 3px;
+  }
+}
+
+/* ===== DARK MODE SUPPORT ===== */
+
+html.dark .breadcrumb-list {
+  color: var(--text-secondary);
+}
+
+html.dark .breadcrumb-item-text {
+  color: var(--text-secondary);
+}
+
+html.dark .breadcrumb-item.active .breadcrumb-item-text {
+  color: var(--primary);
+}
+
+html.dark .breadcrumb-link {
+  color: inherit;
+}
+
+html.dark .breadcrumb-link:hover {
+  color: var(--primary-light);
+}

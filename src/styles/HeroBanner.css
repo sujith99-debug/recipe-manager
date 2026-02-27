@@ -1,0 +1,100 @@
+.hero-banner {
+  position: relative;
+  padding: 3.5rem 2.5rem;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  margin-bottom: var(--space-3xl);
+  animation: slideInUp var(--duration-500) var(--ease-smooth);
+}
+
+.hero-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.12) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.08) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero-banner-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.05) 100%);
+  pointer-events: none;
+}
+
+.hero-banner-content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  color: white;
+}
+
+.hero-banner-title {
+  margin: 0 0 var(--space-md) 0;
+  font-size: 38px;
+  font-weight: 800;
+  color: white;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.hero-banner-subtitle {
+  margin: 0;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.95);
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+.hero-banner-action {
+  margin-top: var(--space-lg);
+}
+
+.hero-banner-action button {
+  padding: 12px 24px;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--primary);
+  border: none;
+  border-radius: var(--radius-lg);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--duration-300) var(--ease-smooth);
+  font-size: 14px;
+}
+
+.hero-banner-action button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.hero-banner.accent {
+  background: linear-gradient(135deg, var(--accent-gradient)) !important;
+}
+
+@media (max-width: 768px) {
+  .hero-banner {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .hero-banner-title {
+    font-size: 28px;
+  }
+
+  .hero-banner-subtitle {
+    font-size: 14px;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,108 @@
+.stats-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-lg);
+  padding: var(--space-lg);
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(232, 223, 215, 0.4);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--duration-300) var(--ease-smooth);
+}
+
+.stats-card:hover {
+  border-color: rgba(124, 58, 237, 0.3);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.stats-card-icon {
+  font-size: 32px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  background: var(--primary-bg);
+  flex-shrink: 0;
+}
+
+.stats-card-default .stats-card-icon {
+  background: rgba(124, 58, 237, 0.08);
+}
+
+.stats-card-success .stats-card-icon {
+  background: rgba(5, 150, 105, 0.08);
+  color: var(--success);
+}
+
+.stats-card-warning .stats-card-icon {
+  background: rgba(217, 119, 6, 0.08);
+  color: var(--warning);
+}
+
+.stats-card-error .stats-card-icon {
+  background: rgba(220, 38, 38, 0.08);
+  color: var(--error);
+}
+
+.stats-card-content {
+  flex: 1;
+}
+
+.stats-card-title {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stats-card-value-row {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+  margin-top: var(--space-xs);
+}
+
+.stats-card-value {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1;
+}
+
+.stats-card-trend {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+}
+
+.trend-up {
+  background: rgba(5, 150, 105, 0.1);
+  color: var(--success);
+}
+
+.trend-down {
+  background: rgba(220, 38, 38, 0.1);
+  color: var(--error);
+}
+
+.stats-card-description {
+  margin: var(--space-xs) 0 0 0;
+  font-size: 11px;
+  color: var(--text-tertiary);
+  line-height: 1.4;
+}
+
+html.dark .stats-card {
+  background: rgba(38, 34, 25, 0.8);
+}
+
+html.dark .stats-card:hover {
+  border-color: rgba(36, 163, 153, 0.4);
+}

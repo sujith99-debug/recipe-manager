@@ -1,0 +1,110 @@
+.recipe-filter {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(232, 223, 215, 0.4);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  height: fit-content;
+  position: sticky;
+  top: calc(var(--header-height) + var(--space-lg));
+}
+
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-lg);
+  border-bottom: 1px solid rgba(232, 223, 215, 0.5);
+}
+
+.filter-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.filter-clear-btn {
+  padding: 6px 12px;
+  background: rgba(220, 38, 38, 0.1);
+  color: var(--error);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+  border-radius: var(--radius-md);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--duration-200) var(--ease-smooth);
+}
+
+.filter-clear-btn:hover {
+  background: rgba(220, 38, 38, 0.15);
+}
+
+.filter-section {
+  margin-bottom: var(--space-lg);
+}
+
+.filter-section-title {
+  margin: 0 0 var(--space-sm) 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  cursor: pointer;
+  transition: all var(--duration-200) var(--ease-smooth);
+}
+
+.filter-option input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--primary);
+}
+
+.filter-option-label {
+  font-size: 13px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  user-select: none;
+}
+
+.filter-option:hover .filter-option-label {
+  color: var(--text);
+}
+
+.filter-active {
+  padding-top: var(--space-lg);
+  border-top: 1px solid rgba(232, 223, 215, 0.5);
+}
+
+.active-filter-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+html.dark .recipe-filter {
+  background: rgba(38, 34, 25, 0.8);
+}
+
+@media (max-width: 900px) {
+  .recipe-filter {
+    position: relative;
+    top: 0;
+    margin-bottom: var(--space-lg);
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "recipe-manager",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .js,.jsx",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/modifiers": "^9.0.0",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@hookform/resolvers": "^2.9.10",
+    "@tanstack/react-query": "^5.0.0",
+    "clsx": "^1.2.1",
+    "date-fns": "^4.1.0",
+    "i18next": "^25.8.10",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hook-form": "^7.50.0",
+    "react-i18next": "^16.5.4",
+    "react-router-dom": "^6.14.0",
+    "uuid": "^9.0.0",
+    "zod": "^3.23.0",
+    "zustand": "^4.4.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@vitejs/plugin-react": "^4.0.0",
+    "eslint": "^8.50.0",
+    "jsdom": "^28.1.0",
+    "prettier": "^2.8.8",
+    "vite": "^5.0.0",
+    "vitest": "^0.34.6"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

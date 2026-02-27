@@ -1,0 +1,122 @@
+[
+  {
+    "id": "prod_1",
+    "name": "Organic Basmati Rice",
+    "description": "Premium quality long grain basmati rice",
+    "price": 12.99,
+    "category": "Grains & Rice",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=300&fit=crop",
+    "stock": 50,
+    "unit": "1kg"
+  },
+  {
+    "id": "prod_2",
+    "name": "Extra Virgin Olive Oil",
+    "description": "Cold-pressed olive oil from Italy",
+    "price": 18.50,
+    "category": "Oils & Condiments",
+    "image": "https://th.bing.com/th/id/OIP.vBVDNUZND6pWxvG-Xc6UUgAAAA?w=200&h=200&c=10&o=6&dpr=1.5&pid=genserp&rm=2",
+    "stock": 30,
+    "unit": "500ml"
+  },
+  {
+    "id": "prod_3",
+    "name": "Fresh Garlic Bulbs",
+    "description": "Fresh organic garlic",
+    "price": 3.99,
+    "category": "Vegetables",
+    "image": "https://www.bigbasket.com/media/uploads/p/l/10000330_16-fresho-garlic.jpg",
+    "stock": 100,
+    "unit": "500g"
+  },
+  {
+    "id": "prod_4",
+    "name": "Himalayan Pink Salt",
+    "description": "Pure Himalayan pink salt",
+    "price": 6.99,
+    "category": "Spices & Seasonings",
+    "image": "https://i2.wp.com/www.savorysimple.net/wp-content/uploads/2019/01/Himalayan-Salt-004-610x407.jpg",
+    "stock": 40,
+    "unit": "500g"
+  },
+  {
+    "id": "prod_5",
+    "name": "Black Truffle Oil",
+    "description": "Gourmet black truffle infused oil",
+    "price": 24.99,
+    "category": "Oils & Condiments",
+    "image": "https://th.bing.com/th/id/OIP.Pjqh3-EAlCAfShXEkEqcTgHaE8?w=200&h=200&c=10&o=6&dpr=1.5&pid=genserp&rm=2",
+    "stock": 15,
+    "unit": "250ml"
+  },
+  {
+    "id": "prod_6",
+    "name": "Fresh Basil",
+    "description": "Fresh organic basil leaves",
+    "price": 4.50,
+    "category": "Herbs & Spices",
+    "image": "https://th.bing.com/th/id/OIP.MiZPPSQHwrg0p9QwRfWYgwAAAA?w=108&h=108&c=1&bgcl=c2ccb5&r=0&o=7&dpr=1.5&pid=ImgRC&rm=3",
+    "stock": 25,
+    "unit": "100g"
+  },
+  {
+    "id": "prod_7",
+    "name": "Organic Turmeric Powder",
+    "description": "Pure organic turmeric powder",
+    "price": 8.99,
+    "category": "Spices & Seasonings",
+    "image": "https://www.bing.com/th/id/OSK.ri61WHwUBxRz8PCPJTXiKogXoHU2q4eOcOnvr9XjiYk?w=224&h=200&c=8&rs=1&qlt=90&o=6&dpr=1.5&pid=3.1&rm=2",
+    "stock": 35,
+    "unit": "250g"
+  },
+  {
+    "id": "prod_8",
+    "name": "Balsamic Vinegar",
+    "description": "Traditional aged balsamic vinegar",
+    "price": 15.99,
+    "category": "Oils & Condiments",
+    "image": "https://th.bing.com/th/id/OIP.gLKR6wvkNJznKPndnE7gLQHaHa?w=200&h=200&c=10&o=6&dpr=1.5&pid=genserp&rm=2",
+    "stock": 20,
+    "unit": "500ml"
+  },
+  {
+    "id": "prod_9",
+    "name": "Organic Cumin Seeds",
+    "description": "Fresh cumin seeds",
+    "price": 5.99,
+    "category": "Spices & Seasonings",
+    "image": "https://th.bing.com/th/id/OIP.aBXOFxVErwqdCQswMRoWzQAAAA?w=200&h=200&c=10&o=6&dpr=1.5&pid=genserp&rm=2",
+    "stock": 45,
+    "unit": "200g"
+  },
+  {
+    "id": "prod_10",
+    "name": "Saffron Threads",
+    "description": "Premium Kashmir saffron",
+    "price": 45.00,
+    "category": "Spices & Seasonings",
+    "image": "https://safisaffron.com.au/cdn/shop/files/DSC_6515-PhotoRoom.png?v=1694414246&width=990",
+    "stock": 10,
+    "unit": "1g"
+  },
+  {
+    "id": "prod_11",
+    "name": "Paneer Cheese",
+    "description": "Fresh homemade paneer cheese",
+    "price": 7.99,
+    "category": "Dairy & Cheese",
+    "image": "https://th.bing.com/th/id/OIP.RM_ZzPoNASx9GgsO5yFEdgHaHa?w=108&h=108&c=1&bgcl=8f01b9&r=0&o=7&dpr=1.5&pid=ImgRC&rm=3",
+    "stock": 20,
+    "unit": "250g"
+  },
+  {
+    "id": "prod_12",
+    "name": "Coconut Milk",
+    "description": "Rich and creamy coconut milk",
+    "price": 3.49,
+    "category": "Dairy & Alternatives",
+    "image": "https://th.bing.com/th/id/OIP.Ylg7CnAOEq61WiHf_Ew-nQHaFj?w=200&h=200&c=10&o=6&dpr=1.5&pid=genserp&rm=2",
+    "stock": 60,
+    "unit": "400ml"
+  }
+]

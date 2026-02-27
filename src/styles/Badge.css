@@ -1,0 +1,70 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 600;
+  transition: all var(--duration-200) var(--ease-smooth);
+}
+
+.badge-md { font-size: 12px; padding: var(--space-xs) var(--space-sm); }
+.badge-sm { font-size: 11px; padding: 3px 8px; }
+.badge-lg { font-size: 13px; padding: var(--space-sm) var(--space-md); }
+
+.badge-default {
+  background: var(--primary-bg);
+  color: var(--primary);
+  border: 1px solid rgba(124, 58, 237, 0.2);
+}
+
+.badge-success {
+  background: rgba(5, 150, 105, 0.1);
+  color: var(--success);
+  border: 1px solid rgba(5, 150, 105, 0.3);
+}
+
+.badge-warning {
+  background: rgba(217, 119, 6, 0.1);
+  color: var(--warning);
+  border: 1px solid rgba(217, 119, 6, 0.3);
+}
+
+.badge-error {
+  background: rgba(220, 38, 38, 0.1);
+  color: var(--error);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+}
+
+.badge-info {
+  background: rgba(8, 145, 178, 0.1);
+  color: var(--info);
+  border: 1px solid rgba(8, 145, 178, 0.3);
+}
+
+.badge-accent {
+  background: rgba(251, 191, 36, 0.1);
+  color: var(--accent);
+  border: 1px solid rgba(251, 191, 36, 0.3);
+}
+
+.badge-secondary {
+  background: rgba(93, 79, 71, 0.1);
+  color: var(--secondary);
+  border: 1px solid rgba(93, 79, 71, 0.3);
+}
+
+.badge-icon {
+  display: inline-flex;
+  font-size: 11px;
+}
+
+.badge-label {
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+html.dark .badge {
+  opacity: 0.9;
+}

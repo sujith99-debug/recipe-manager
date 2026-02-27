@@ -1,0 +1,398 @@
+.recipe-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.recipe-card-tag {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  background: #f3f4f6;
+  color: #374151;
+  letter-spacing: 0.2px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  transition: background 0.2s, color 0.2s;
+}
+
+html.dark .recipe-card-tag {
+  background: #23272f;
+  color: #e5e7eb;
+}
+/* Ribbon-style badge for difficulty */
+.card-difficulty-ribbon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 15;
+}
+
+.ribbon-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 32px;
+  background: #22c55e;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 0 0 8px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  letter-spacing: 0.5px;
+}
+.ribbon-easy {
+  background: #22c55e;
+}
+.ribbon-medium {
+  background: #f59e11;
+}
+.ribbon-hard {
+  background: #ef4444;
+}
+/* Prominent floating badge for difficulty (matches Card.css) */
+.card-difficulty-badge {
+  position: absolute;
+  top: 18px;
+  left: 0;
+  z-index: 12;
+  background: linear-gradient(135deg, #fff 80%, rgba(0,0,0,0.03) 100%);
+  border-top-right-radius: 1.5rem;
+  border-bottom-right-radius: 1.5rem;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10), 0 1.5px 0 rgba(0,0,0,0.04);
+  padding: 0.25rem 1.25rem 0.25rem 0.75rem;
+  display: flex;
+  align-items: center;
+  min-width: 80px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  transform: translateY(-8px);
+}
+
+.card-difficulty-badge .badge {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  box-shadow: none;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+.recipe-card-enhanced {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(232, 223, 215, 0.4);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: all var(--duration-300) var(--ease-smooth);
+  text-decoration: none;
+  color: inherit;
+  height: 320px;
+  max-height: 320px;
+}
+
+.recipe-card-enhanced:hover {
+  border-color: rgba(124, 58, 237, 0.3);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-6px);
+}
+
+.recipe-card-image-container {
+  position: relative;
+  height: 200px;
+  aspect-ratio: unset;
+  overflow: hidden;
+  background: linear-gradient(135deg, #dcd0c5 0%, #d4cfc8 100%);
+}
+
+.recipe-card-image {
+  width: 100%;
+  height: 100%;
+}
+
+.recipe-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--duration-300) var(--ease-smooth);
+}
+
+.recipe-card-enhanced:hover .recipe-card-image img {
+  transform: scale(1.05);
+}
+
+.recipe-card-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  background: linear-gradient(135deg, #dcd0c5 0%, #d4cfc8 100%);
+}
+
+/* Quick Info Overlay */
+.recipe-card-quick-info {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.recipe-card-time {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 6px 10px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.recipe-card-favorite {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  transition: all var(--duration-300) var(--ease-smooth);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.recipe-card-favorite:hover {
+  transform: scale(1.12);
+}
+
+.recipe-card-favorite.active {
+  animation: favoriteHop 0.4s var(--ease-spring);
+}
+
+@keyframes favoriteHop {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+}
+
+/* Difficulty Badge */
+.recipe-card-difficulty {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+}
+
+/* Card Body */
+.recipe-card-body {
+  padding: 0.7rem 1.2rem 0.7rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.5rem;
+}
+
+.recipe-card-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #222;
+  line-height: 1.3;
+}
+
+.recipe-card-enhanced:hover .recipe-card-title {
+  color: var(--primary);
+}
+
+.recipe-card-description {
+  margin: 0;
+  font-size: 13px;
+  color: #374151;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Meta Info */
+.recipe-card-meta {
+  display: flex;
+  gap: var(--space-sm);
+  font-size: 12px;
+  color: #374151;
+  margin-top: auto;
+}
+
+.recipe-card-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.meta-icon {
+  font-size: 12px;
+}
+
+/* Tags */
+.recipe-card-tags {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.recipe-card-tag {
+  display: inline-block;
+  padding: 4px 8px;
+  background: rgba(124, 58, 237, 0.08);
+  color: var(--primary);
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.recipe-card-tag-more {
+  display: inline-block;
+  padding: 4px 8px;
+  color: var(--text-tertiary);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+html.dark .recipe-card-enhanced {
+  background: rgba(38, 34, 25, 0.8);
+}
+
+html.dark .recipe-card-enhanced:hover {
+  border-color: rgba(36, 163, 153, 0.4);
+}
+
+html.dark .recipe-card-title {
+  color: #f3f4f6;
+}
+
+html.dark .recipe-card-enhanced:hover .recipe-card-title {
+  color: var(--primary);
+}
+
+html.dark .recipe-card-description {
+  color: #d1d5db;
+}
+
+html.dark .recipe-card-meta {
+  color: #d1d5db;
+}
+
+/* Login Required Modal - Backdrop and Container */
+.login-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(30, 41, 59, 0.35);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Modal Dialog Box */
+.login-modal {
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+  padding: 2.5rem 2.5rem 2rem 2.5rem;
+  min-width: 340px;
+  max-width: 90vw;
+  text-align: center;
+  border: 1.5px solid var(--border);
+  backdrop-filter: blur(12px);
+  animation: modalSlideIn 0.3s var(--ease-smooth);
+}
+
+/* Modal Header with Icon */
+.login-modal-icon {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.login-modal-title {
+  margin: 0 0 10px 0;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.login-modal-description {
+  margin: 0 0 24px 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+/* Modal Action Buttons */
+.login-modal-button {
+  width: 100%;
+  padding: 12px 32px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s, transform 0.18s;
+  border: none;
+  margin-bottom: 8px;
+}
+
+.login-modal-button-primary {
+  background: #fff;
+  color: #232946;
+  border: 1.5px solid #ececec;
+  box-shadow: 0 2px 12px rgba(30, 41, 59, 0.06);
+}
+
+.login-modal-button-primary:hover {
+  background: #f9f9f9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(30, 41, 59, 0.1);
+}
+
+.login-modal-button-secondary {
+  background: none;
+  color: var(--text-secondary);
+  border: none;
+  font-size: 15px;
+  margin-top: 8px;
+  padding: 8px 16px;
+}
+
+.login-modal-button-secondary:hover {
+  color: var(--text);
+  background: rgba(0, 0, 0, 0.04);
+}
+
+/* Modal Animation */
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

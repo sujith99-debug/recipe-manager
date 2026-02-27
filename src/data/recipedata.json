@@ -1,0 +1,382 @@
+[
+  {
+    "id": "r1",
+    "title": "Lemon Herb Roast Chicken",
+    "slug": "lemon-herb-roast-chicken",
+    "description": "Crispy roast chicken with lemon and herbs.",
+    "coverImage": "https://s3.us-east-2.amazonaws.com/my-recipe-box-app/images/recipes/5e5d526ad02c5600203960b0/1764014450023.jpg",
+    "servings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 75,
+    "difficulty": "Medium",
+    "tags": ["dinner", "roast"],
+    "categories": ["poultry"],
+    "allergens": ["chicken", "poultry"],
+    "ingredients": [
+      { "id": "i1", "name": "Whole chicken", "quantity": 1, "unit": "kg", "notes": "" },
+      { "id": "i2", "name": "Lemon", "quantity": 2, "unit": "pcs", "notes": "zest and juice" }
+    ],
+    "steps": [
+      { "id": "s1", "text": "Preheat oven to 200°C (400°F).", "image": "https://images.pexels.com/photos/6205719/pexels-photo-6205719.jpeg" },
+      { "id": "s2", "text": "Pat chicken dry; season cavity with salt and pepper.", "image": "https://cdn.pixabay.com/photo/2016/01/14/21/05/chicken-1149503_1280.jpg" },
+      { "id": "s3", "text": "Rub chicken with olive oil, herbs, lemon zest, and minced garlic.", "image": "https://images.pexels.com/photos/3952042/pexels-photo-3952042.jpeg" },
+      { "id": "s4", "text": "Stuff cavity with lemon halves and herb sprigs; tie legs with kitchen twine.", "image": "https://images.pexels.com/photos/3654591/pexels-photo-3654591.jpeg" },
+      { "id": "s5", "text": "Roast on a rack breast-side up for 45 minutes.", "timerSeconds": 2700, "image": "https://images.unsplash.com/photo-1604908815119-21a7d2d0d9e6" },
+      { "id": "s6", "text": "Baste with pan juices; continue roasting until juices run clear (20–30 minutes).", "timerSeconds": 1800, "image": "https://images.pexels.com/photos/5639328/pexels-photo-5639328.jpeg" },
+      { "id": "s7", "text": "Rest 10 minutes, carve, and drizzle with lemon juice.", "timerSeconds": 600, "image": "https://cdn.pixabay.com/photo/2017/02/15/09/28/chicken-2067456_1280.jpg" }
+    ],
+    "nutrition": { "calories": 650, "protein": 55, "carbs": 4, "fat": 45 },
+    "isPublished": true,
+    "authorId": "admin1",
+    "createdAt": "2026-02-01T10:00:00Z",
+    "updatedAt": "2026-02-01T10:00:00Z"
+  },
+  {
+    "id": "r2",
+    "title": "Vegan Chickpea Curry",
+    "slug": "vegan-chickpea-curry",
+    "description": "Comforting curry with chickpeas and coconut milk.",
+    "coverImage": "https://s3.us-east-2.amazonaws.com/my-recipe-box-app/images/recipes/695015cf4a6febec865f1b7b/1766856219119.jpg",
+    "servings": 3,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "difficulty": "Easy",
+    "tags": ["vegan", "curry"],
+    "categories": ["main"],
+    "allergens": ["coconut"],
+    "ingredients": [
+      { "id": "i1", "name": "Chickpeas", "quantity": 400, "unit": "g", "notes": "canned, drained" },
+      { "id": "i2", "name": "Coconut milk", "quantity": 200, "unit": "ml", "notes": "" }
+    ],
+    "steps": [
+      { "id": "s1", "text": "Sauté onions with oil until translucent; add garlic and ginger.", "image": "https://images.pexels.com/photos/4106480/pexels-photo-4106480.jpeg" },
+      { "id": "s2", "text": "Bloom spices (curry powder, cumin, turmeric) for 60 seconds.", "timerSeconds": 60, "image": "https://cdn.pixabay.com/photo/2016/03/05/19/02/spices-1233419_1280.jpg" },
+      { "id": "s3", "text": "Stir in tomato paste and cook until darkened.", "image": "https://images.unsplash.com/photo-1604908554027-7b7a3f90c404" },
+      { "id": "s4", "text": "Add chickpeas and coconut milk; simmer gently for 20 minutes.", "timerSeconds": 1200, "image": "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg" },
+      { "id": "s5", "text": "Adjust salt; finish with lime juice and chopped cilantro.", "image": "https://cdn.pixabay.com/photo/2016/03/05/22/14/coriander-1231654_1280.jpg" }
+    ],
+    "nutrition": { "calories": 420, "protein": 15, "carbs": 45, "fat": 18 },
+    "isPublished": true,
+    "authorId": "admin1",
+    "createdAt": "2026-01-20T09:00:00Z",
+    "updatedAt": "2026-01-20T09:00:00Z"
+  },
+  {
+    "id": "r3",
+    "title": "Blueberry Pancakes",
+    "slug": "blueberry-pancakes",
+    "description": "Fluffy pancakes studded with fresh blueberries.",
+    "coverImage": "https://s3.us-east-2.amazonaws.com/my-recipe-box-app/images/recipes/684f2e494aaf8e7b2bab702b/1763789722449.jpg",
+    "servings": 2,
+    "prepMinutes": 8,
+    "cookMinutes": 10,
+    "difficulty": "Easy",
+    "tags": ["breakfast", "sweet"],
+    "categories": ["breakfast"],
+    "allergens": ["gluten", "dairy"],
+    "ingredients": [
+      { "id": "i1", "name": "Flour", "quantity": 150, "unit": "g", "notes": "" },
+      { "id": "i2", "name": "Blueberries", "quantity": 100, "unit": "g", "notes": "fresh or frozen" }
+    ],
+    "steps": [
+      { "id": "s1", "text": "Whisk dry ingredients in one bowl; wet ingredients in another.", "image": "https://images.pexels.com/photos/4110003/pexels-photo-4110003.jpeg" },
+      { "id": "s2", "text": "Combine until just mixed; fold in blueberries (do not overmix).", "image": "https://cdn.pixabay.com/photo/2018/05/28/13/15/dough-3434586_1280.jpg" },
+      { "id": "s3", "text": "Heat a lightly oiled griddle over medium; pour 1/4 cup batter per pancake.", "image": "https://images.unsplash.com/photo-1495527402979-7f52698a3d94" },
+      { "id": "s4", "text": "Cook until bubbles form and edges set (~2–3 min); flip and cook 1–2 min.", "timerSeconds": 300, "image": "https://images.pexels.com/photos/5591711/pexels-photo-5591711.jpeg" },
+      { "id": "s5", "text": "Serve with butter, maple syrup, and extra berries.", "image": "https://cdn.pixabay.com/photo/2017/06/02/18/24/pancakes-2364370_1280.jpg" }
+    ],
+    "nutrition": { "calories": 520, "protein": 10, "carbs": 80, "fat": 15 },
+    "isPublished": true,
+    "authorId": "admin1",
+    "createdAt": "2026-02-05T08:30:00Z",
+    "updatedAt": "2026-02-05T08:30:00Z"
+  },
+  {
+    "id": "r4",
+    "title": "Spaghetti Carbonara",
+    "slug": "spaghetti-carbonara",
+    "description": "Classic Italian pasta with creamy eggs and bacon.",
+    "coverImage": "https://s3.us-east-2.amazonaws.com/my-recipe-box-app/images/recipes/698a05bdbc1f9b4c4dd07eaf/1770653117348.jpg",
+    "servings": 2,
+    "prepMinutes": 5,
+    "cookMinutes": 20,
+    "difficulty": "Medium",
+    "tags": ["pasta", "italian"],
+    "categories": ["main"],
+    "allergens": ["gluten", "dairy", "eggs"],
+    "ingredients": [
+      { "id": "i1", "name": "Spaghetti", "quantity": 200, "unit": "g", "notes": "" },
+      { "id": "i2", "name": "Bacon", "quantity": 100, "unit": "g", "notes": "diced" },
+      { "id": "i3", "name": "Eggs", "quantity": 2, "unit": "pcs", "notes": "" },
+      { "id": "i4", "name": "Parmesan cheese", "quantity": 50, "unit": "g", "notes": "grated" }
+    ],
+    "steps": [
+      { "id": "s1", "text": "Boil spaghetti in salted water until al dente.", "timerSeconds": 600, "image": "https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg" },
+      { "id": "s2", "text": "Fry bacon/pancetta until crisp; reserve fat.", "timerSeconds": 300, "image": "https://cdn.pixabay.com/photo/2014/10/19/20/59/bacon-494121_1280.jpg" },
+      { "id": "s3", "text": "Whisk eggs with grated parmesan and black pepper in a bowl.", "image": "https://images.unsplash.com/photo-1523986371872-9d3ba2e2f642" },
+      { "id": "s4", "text": "Toss hot pasta with bacon and fat off the heat.", "image": "https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg" },
+      { "id": "s5", "text": "Add egg-cheese mixture and toss quickly until glossy (do not scramble).", "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19" },
+      { "id": "s6", "text": "Adjust with pasta water; finish with pepper and extra cheese. Serve immediately.", "image": "https://cdn.pixabay.com/photo/2017/12/10/15/16/spaghetti-3016729_1280.jpg" }
+    ],
+    "nutrition": { "calories": 580, "protein": 28, "carbs": 52, "fat": 32 },
+    "isPublished": true,
+    "authorId": "admin1",
+    "createdAt": "2026-02-03T12:00:00Z",
+    "updatedAt": "2026-02-03T12:00:00Z"
+  },
+  {
+    "id": "r5",
+    "title": "Green Smoothie Bowl",
+    "slug": "green-smoothie-bowl",
+    "description": "Nutritious blended greens topped with granola and berries.",
+    "coverImage": "https://s3.us-east-2.amazonaws.com/my-recipe-box-app/images/recipes/696562a34f5f63c6cfab3020/1768937854922.jpg",
+    "servings": 1,
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "difficulty": "Easy",
+    "tags": ["breakfast", "healthy", "vegan"],
+    "categories": ["breakfast"],
+    "allergens": ["nuts"],
+    "ingredients": [
+      { "id": "i1", "name": "Spinach", "quantity": 100, "unit": "g", "notes": "" },
+      { "id": "i2", "name": "Banana", "quantity": 1, "unit": "pcs", "notes": "" },
+      { "id": "i3", "name": "Greek yogurt", "quantity": 200, "unit": "g", "notes": "" },
+      { "id": "i4", "name": "Granola", "quantity": 50, "unit": "g", "notes": "" },
+      { "id": "i5", "name": "Blueberries", "quantity": 50, "unit": "g", "notes": "" }
+    ],
+    "steps": [
+      { "id": "s1", "text": "Blend spinach, banana, and yogurt until very smooth.", "image": "https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg" },
+      { "id": "s2", "text": "Adjust thickness with a splash of milk or ice; blend again.", "image": "https://cdn.pixabay.com/photo/2016/11/29/09/31/smoothie-1869290_1280.jpg" },
+      { "id": "s3", "text": "Pour into a bowl and smooth the surface.", "image": "https://images.unsplash.com/photo-1526318472351-c75fcf070305" },
+      { "id": "s4", "text": "Top with granola and blueberries; add nuts or seeds if desired.", "image": "https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg" }
+    ],
+    "nutrition": { "calories": 380, "protein": 22, "carbs": 45, "fat": 12 },
+    "isPublished": true,
+    "authorId": "admin1",
+    "createdAt": "2026-02-02T07:00:00Z",
+    "updatedAt": "2026-02-02T07:00:00Z"
+  },
+  {
+    "id": "r6",
+    "title": "Grilled Salmon with Asparagus",
+    "slug": "grilled-salmon-asparagus",
+    "description": "Healthy grilled salmon fillet with seasonal asparagus.",
+    "coverImage": "https://s3.us-east-2.amazonaws.com/my-recipe-box-app/images/recipes/678ed3d5e5e82fb864c7ddaf/1765586758114.jpg",
+    "servings": 2,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "difficulty": "Medium",
+    "tags": ["dinner", "seafood", "healthy"],
+    "categories": ["main"],
+    "allergens": ["fish"],
+    "ingredients": [
+      { "id": "i1", "name": "Salmon fillet", "quantity": 400, "unit": "g", "notes": "" },
+      { "id": "i2", "name": "Asparagus", "quantity": 300, "unit": "g", "notes": "fresh" },
+      { "id": "i3", "name": "Lemon", "quantity": 1, "unit": "pcs", "notes": "" },
+      { "id": "i4", "name": "Olive oil", "quantity": 2, "unit": "tbsp", "notes": "" }
+    ],
+    "steps": [
+      { "id": "s1", "text": "Preheat grill or grill pan to high heat; oil the grates.", "image": "https://images.pexels.com/photos/4106482/pexels-photo-4106482.jpeg" },
+      { "id": "s2", "text": "Season salmon and asparagus with salt, pepper, and olive oil.", "image": "https://cdn.pixabay.com/photo/2016/10/05/05/10/salmon-1718718_1280.jpg" },
+      { "id": "s3", "text": "Grill salmon skin-side down 5–7 minutes until mostly opaque.", "timerSeconds": 420, "image": "https://images.unsplash.com/photo-1544025162-d76694265947" },
+      { "id": "s4", "text": "Flip briefly to finish; rest 2 minutes.", "timerSeconds": 120, "image": "https://images.pexels.com/photos/3738761/pexels-photo-3738761.jpeg" },
+      { "id": "s5", "text": "Grill asparagus 4–5 minutes until tender-crisp; finish with lemon.", "timerSeconds": 300, "image": "https://cdn.pixabay.com/photo/2016/04/13/22/43/asparagus-1322126_1280.jpg" }
+    ],
+    "nutrition": { "calories": 520, "protein": 48, "carbs": 8, "fat": 35 },
+    "isPublished": true,
+    "authorId": "admin1",
+    "createdAt": "2026-02-04T18:00:00Z",
+    "updatedAt": "2026-02-04T18:00:00Z"
+  },
+  {
+    "id": "r7",
+    "title": "Thai Pad Thai Noodles",
+    "slug": "thai-pad-thai-noodles",
+    "description": "Authentic Thai stir-fried noodles with shrimp and peanuts.",
+    "coverImage": "https://s3.us-east-2.amazonaws.com/my-recipe-box-app/images/recipes/5e7e64828fc8d10020c463a2/1763751808794.jpg",
+    "servings": 3,
+    "prepMinutes": 15,
+    "cookMinutes": 10,
+    "difficulty": "Medium",
+    "tags": ["asian", "noodles", "spicy"],
+    "categories": ["main"],
+    "allergens": ["peanuts", "seafood"],
+    "ingredients": [
+      { "id": "i1", "name": "Rice noodles", "quantity": 250, "unit": "g", "notes": "" },
+      { "id": "i2", "name": "Shrimp", "quantity": 250, "unit": "g", "notes": "" },
+      { "id": "i3", "name": "Peanuts", "quantity": 50, "unit": "g", "notes": "crushed" },
+      { "id": "i4", "name": "Tamarind paste", "quantity": 2, "unit": "tbsp", "notes": "" }
+    ],
+    "steps": [
+      { "id": "s1", "text": "Soak rice noodles in warm water until pliable; drain.", "image": "https://images.pexels.com/photos/6937451/pexels-photo-6937451.jpeg" },
+      { "id": "s2", "text": "Stir-fry shrimp in oil until pink; remove and set aside.", "timerSeconds": 300, "image": "https://cdn.pixabay.com/photo/2016/03/05/19/06/prawns-1233465_1280.jpg" },
+      { "id": "s3", "text": "Add aromatics; push aside and scramble an egg (optional).", "image": "https://images.unsplash.com/photo-1584305574649-1e6b9bfb87a2" },
+      { "id": "s4", "text": "Add noodles, tamarind, fish/soy sauce, and palm sugar; toss 2–3 minutes.", "timerSeconds": 180, "image": "https://images.pexels.com/photos/255501/pexels-photo-255501.jpeg" },
+      { "id": "s5", "text": "Return shrimp; add bean sprouts, chives, and crushed peanuts. Serve with lime.", "image": "https://images.unsplash.com/photo-1544025162-287c27987b05" }
+    ],
+    "nutrition": { "calories": 450, "protein": 26, "carbs": 52, "fat": 16 },
+    "isPublished": true,
+    "authorId": "admin1",
+    "createdAt": "2026-02-06T19:00:00Z",
+    "updatedAt": "2026-02-06T19:00:00Z"
+  },
+  {
+    "id": "r8",
+    "title": "Chocolate Lava Cake",
+    "slug": "chocolate-lava-cake",
+    "description": "Decadent chocolate cake with molten lava center.",
+    "coverImage": "https://s3.us-east-2.amazonaws.com/my-recipe-box-app/images/recipes/689aae8c6e4ae37d0f038c4c/1763717805101.jpg",
+    "servings": 2,
+    "prepMinutes": 5,
+    "cookMinutes": 12,
+    "difficulty": "Medium",
+    "tags": ["dessert", "chocolate", "sweet"],
+    "categories": ["dessert"],
+    "allergens": ["dairy", "eggs", "gluten"],
+    "ingredients": [
+      { "id": "i1", "name": "Dark chocolate", "quantity": 200, "unit": "g", "notes": "" },
+      { "id": "i2", "name": "Butter", "quantity": 100, "unit": "g", "notes": "" },
+      { "id": "i3", "name": "Eggs", "quantity": 3, "unit": "pcs", "notes": "" },
+      { "id": "i4", "name": "Sugar", "quantity": 50, "unit": "g", "notes": "" }
+    ],
+    "steps": [
+      { "id": "s1", "text": "Grease and flour ramekins; set on a baking tray.", "image": "https://images.pexels.com/photos/4109998/pexels-photo-4109998.jpeg" },
+      { "id": "s2", "text": "Melt chocolate and butter together over a double boiler.", "image": "https://images.unsplash.com/photo-1612538498692-c7da46edc0b1" },
+      { "id": "s3", "text": "Beat eggs and sugar until pale and thick.", "image": "https://cdn.pixabay.com/photo/2017/06/06/08/24/eggs-2373521_1280.jpg" },
+      { "id": "s4", "text": "Fold chocolate mixture into eggs; add a little flour and pinch of salt.", "image": "https://images.pexels.com/photos/5639335/pexels-photo-5639335.jpeg" },
+      { "id": "s5", "text": "Pour into ramekins and bake at 200°C for 12 minutes.", "timerSeconds": 720, "image": "https://images.pexels.com/photos/4109995/pexels-photo-4109995.jpeg" },
+      { "id": "s6", "text": "Invert onto plates, dust with cocoa, and serve immediately.", "image": "https://images.unsplash.com/photo-1607958996333-41aef7b1f4aa" }
+    ],
+    "nutrition": { "calories": 580, "protein": 8, "carbs": 48, "fat": 42 },
+    "isPublished": true,
+    "authorId": "admin1",
+    "createdAt": "2026-02-07T20:00:00Z",
+    "updatedAt": "2026-02-07T20:00:00Z"
+  },
+  {
+    "id": "r9",
+    "title": "Caprese Salad",
+    "slug": "caprese-salad",
+    "description": "Fresh Italian salad with tomatoes, mozzarella and basil.",
+    "coverImage": "https://s3.us-east-2.amazonaws.com/my-recipe-box-app/images/recipes/68893d0f640c2356eabb065c/1764101418521.jpg",
+    "servings": 2,
+    "prepMinutes": 10,
+    "cookMinutes": 0,
+    "difficulty": "Easy",
+    "tags": ["salad", "vegetarian", "italian"],
+    "categories": ["starter"],
+    "allergens": ["dairy"],
+    "ingredients": [
+      { "id": "i1", "name": "Cherry tomatoes", "quantity": 250, "unit": "g", "notes": "" },
+      { "id": "i2", "name": "Fresh mozzarella", "quantity": 200, "unit": "g", "notes": "" },
+      { "id": "i3", "name": "Basil", "quantity": 15, "unit": "g", "notes": "fresh" },
+      { "id": "i4", "name": "Olive oil", "quantity": 3, "unit": "tbsp", "notes": "" }
+    ],
+    "steps": [
+      { "id": "s1", "text": "Slice tomatoes and mozzarella into even rounds.", "image": "https://images.pexels.com/photos/3026809/pexels-photo-3026809.jpeg" },
+      { "id": "s2", "text": "Arrange alternately on a plate; tuck basil leaves between slices.", "image": "https://cdn.pixabay.com/photo/2017/05/16/11/05/caprese-2315614_1280.jpg" },
+      { "id": "s3", "text": "Drizzle with olive oil; season with flaky salt and cracked pepper.", "image": "https://images.unsplash.com/photo-1566473967668-c07756d41e04" },
+      { "id": "s4", "text": "Optional: finish with a splash of balsamic reduction.", "image": "https://images.pexels.com/photos/5639329/pexels-photo-5639329.jpeg" }
+    ],
+    "nutrition": { "calories": 280, "protein": 16, "carbs": 6, "fat": 22 },
+    "isPublished": true,
+    "authorId": "admin1",
+    "createdAt": "2026-02-08T12:30:00Z",
+    "updatedAt": "2026-02-08T12:30:00Z"
+  },
+  {
+    "id": "r10",
+    "title": "Beef Tacos",
+    "slug": "beef-tacos",
+    "description": "Delicious Mexican-style beef tacos with fresh toppings.",
+    "coverImage": "https://s3.us-east-2.amazonaws.com/my-recipe-box-app/images/recipes/681630d25b255685d1a3ec58/1763665610789.jpg",
+    "servings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "difficulty": "Easy",
+    "tags": ["mexican", "dinner", "beef"],
+    "categories": ["main"],
+    "allergens": [],
+    "ingredients": [
+      { "id": "i1", "name": "Ground beef", "quantity": 500, "unit": "g", "notes": "" },
+      { "id": "i2", "name": "Taco tortillas", "quantity": 8, "unit": "pcs", "notes": "" },
+      { "id": "i3", "name": "Cheddar cheese", "quantity": 100, "unit": "g", "notes": "grated" },
+      { "id": "i4", "name": "Lettuce", "quantity": 100, "unit": "g", "notes": "" }
+    ],
+    "steps": [
+      { "id": "s1", "text": "Brown ground beef in a skillet; add taco seasoning and a splash of water.", "timerSeconds": 600, "image": "https://images.pexels.com/photos/5639326/pexels-photo-5639326.jpeg" },
+      { "id": "s2", "text": "Warm tortillas in a dry pan or directly over the flame.", "image": "https://cdn.pixabay.com/photo/2016/10/19/18/00/tortilla-1756099_1280.jpg" },
+      { "id": "s3", "text": "Assemble tacos with beef, cheese, lettuce, salsa, and lime.", "image": "https://images.unsplash.com/photo-1604908554027-761aee1183d3" },
+      { "id": "s4", "text": "Optional: top with sour cream and fresh cilantro.", "image": "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg" }
+    ],
+    "nutrition": { "calories": 420, "protein": 32, "carbs": 28, "fat": 20 },
+    "isPublished": true,
+    "authorId": "admin1",
+    "createdAt": "2026-02-09T18:00:00Z",
+    "updatedAt": "2026-02-09T18:00:00Z"
+  },
+  {
+    "id": "r11",
+    "title": "Mushroom Risotto",
+    "slug": "mushroom-risotto",
+    "description": "Creamy Arborio rice with earthy mushrooms and parmesan.",
+    "coverImage": "https://s3.us-east-2.amazonaws.com/my-recipe-box-app/images/recipes/691d1180b205e37db376ab97/1764639352561.jpg",
+    "servings": 3,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "difficulty": "Hard",
+    "tags": ["italian", "vegetarian", "dinner"],
+    "categories": ["main"],
+    "allergens": ["dairy", "gluten"],
+    "ingredients": [
+      { "id": "i1", "name": "Arborio rice", "quantity": 300, "unit": "g", "notes": "" },
+      { "id": "i2", "name": "Mushrooms", "quantity": 250, "unit": "g", "notes": "mixed, sliced" },
+      { "id": "i3", "name": "Vegetable broth", "quantity": 800, "unit": "ml", "notes": "" },
+      { "id": "i4", "name": "Parmesan cheese", "quantity": 100, "unit": "g", "notes": "" }
+    ],
+    "steps": [
+      { "id": "s1", "text": "Sauté mushrooms in butter until browned; set aside.", "image": "https://images.pexels.com/photos/3654597/pexels-photo-3654597.jpeg" },
+      { "id": "s2", "text": "Toast rice in butter with shallots for 2 minutes.", "timerSeconds": 120, "image": "https://cdn.pixabay.com/photo/2016/12/26/16/09/risotto-1932463_1280.jpg" },
+      { "id": "s3", "text": "Add wine; cook until absorbed.", "image": "https://images.unsplash.com/photo-1505575967455-40e256f73376" },
+      { "id": "s4", "text": "Add warm broth a ladle at a time, stirring constantly (15–20 minutes).", "timerSeconds": 1200, "image": "https://images.pexels.com/photos/1556418/pexels-photo-1556418.jpeg" },
+      { "id": "s5", "text": "Stir in mushrooms and parmesan; season and rest 2 minutes.", "timerSeconds": 120, "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19" }
+    ],
+    "nutrition": { "calories": 520, "protein": 18, "carbs": 65, "fat": 16 },
+    "isPublished": true,
+    "authorId": "admin1",
+    "createdAt": "2026-02-10T19:30:00Z",
+    "updatedAt": "2026-02-10T19:30:00Z"
+  },
+  {
+    "id": "r12",
+    "title": "Berry Cheesecake",
+    "slug": "berry-cheesecake",
+    "description": "Creamy cheesecake topped with fresh berries.",
+    "coverImage": "https://s3.us-east-2.amazonaws.com/my-recipe-box-app/images/recipes/637c91a2038f7e7dc0251916/1763853148928.jpg",
+    "servings": 8,
+    "prepMinutes": 20,
+    "cookMinutes": 45,
+    "difficulty": "Hard",
+    "tags": ["dessert", "cheesecake", "berries"],
+    "categories": ["dessert"],
+    "allergens": ["dairy", "eggs", "gluten"],
+    "ingredients": [
+      { "id": "i1", "name": "Graham crackers", "quantity": 250, "unit": "g", "notes": "" },
+      { "id": "i2", "name": "Cream cheese", "quantity": 500, "unit": "g", "notes": "" },
+      { "id": "i3", "name": "Eggs", "quantity": 2, "unit": "pcs", "notes": "" },
+      { "id": "i4", "name": "Mixed berries", "quantity": 300, "unit": "g", "notes": "" }
+    ],
+    "steps": [
+      { "id": "s1", "text": "Crush crackers and mix with melted butter; press into a lined tin.", "image": "https://images.pexels.com/photos/4110006/pexels-photo-4110006.jpeg" },
+      { "id": "s2", "text": "Beat cream cheese with sugar and vanilla until smooth.", "image": "https://images.unsplash.com/photo-1587241321921-91a834d6a8dc" },
+      { "id": "s3", "text": "Add eggs one at a time; do not overmix.", "image": "https://cdn.pixabay.com/photo/2016/06/08/10/38/egg-1443753_1280.jpg" },
+      { "id": "s4", "text": "Pour filling over crust; bake at 180°C for 45 minutes.", "timerSeconds": 2700, "image": "https://images.pexels.com/photos/4109999/pexels-photo-4109999.jpeg" },
+      { "id": "s5", "text": "Cool completely; top with glazed fresh berries.", "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e" }
+    ],
+    "nutrition": { "calories": 420, "protein": 12, "carbs": 35, "fat": 28 },
+    "isPublished": true,
+    "authorId": "admin1",
+    "createdAt": "2026-02-11T16:00:00Z",
+    "updatedAt": "2026-02-11T16:00:00Z"
+  }
+]

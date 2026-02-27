@@ -1,0 +1,506 @@
+.modern-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  background: var(--surface);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--gray-200);
+  padding: var(--space-lg) var(--space-xl);
+  margin: var(--space-xl) 0 var(--space-lg) 0;
+  flex-wrap: wrap;
+}
+.filter-search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  flex: 1 1 220px;
+}
+.filter-icon {
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+}
+.filter-input {
+  flex: 1;
+  min-width: 180px;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--gray-300);
+  font-size: 1rem;
+  background: var(--gray-50);
+  color: var(--text);
+  outline: none;
+  transition: border-color var(--duration-150) var(--ease-smooth);
+}
+.filter-input:focus {
+  border-color: var(--primary);
+}
+.filter-group {
+  display: flex;
+  gap: var(--space-xs);
+}
+.filter-btn {
+  background: var(--gray-100);
+  color: var(--text);
+  border: none;
+  border-radius: var(--radius-full);
+  padding: 0.5rem 0.9rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--duration-150) var(--ease-smooth), color var(--duration-150) var(--ease-smooth), box-shadow var(--duration-150) var(--ease-smooth);
+  box-shadow: none;
+  outline: none;
+  opacity: 0.85;
+}
+.filter-btn.active, .filter-btn:hover {
+  background: var(--primary);
+  color: #fff;
+  opacity: 1;
+  box-shadow: 0 2px 8px rgba(124,58,237,0.10);
+}
+.fav-btn {
+  font-size: 1.3rem;
+  padding: 0.5rem 1.1rem;
+  background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+  color: var(--text);
+}
+.fav-btn.active, .fav-btn:hover {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(239,68,68,0.13);
+}
+
+.modern-tabs {
+  display: flex;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+.modern-tab-btn {
+  position: relative;
+  background: #f5f3ff;
+  color: #8b5cf6;
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 2.2rem 0.7rem 1.6rem;
+  font-size: 1.08rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  transition: background 0.18s, color 0.18s;
+  box-shadow: none;
+  margin-bottom: 0.2rem;
+}
+.modern-tab-btn.active {
+  background: #8b5cf6;
+  color: #fff;
+  font-weight: 700;
+}
+.modern-tab-btn:hover {
+  background: #ede9fe;
+  color: #8b5cf6;
+}
+.tab-count {
+  display: inline-block;
+  background: #ede9fe;
+  color: #8b5cf6;
+  padding: 0.18em 0.9em;
+  border-radius: 999px;
+  font-size: 0.95em;
+  font-weight: 700;
+  margin-left: 0.7em;
+  box-shadow: none;
+}
+.modern-tab-btn.active .tab-count {
+  background: #a78bfa;
+  color: #fff;
+}
+.tab-underline {
+  position: absolute;
+  left: 16%;
+  right: 16%;
+  bottom: 0.18rem;
+  height: 3px;
+  border-radius: 2px;
+  background: #2563eb;
+  animation: tab-underline-in 0.32s var(--ease-smooth);
+}
+@keyframes tab-underline-in {
+  from { width: 0; opacity: 0; }
+  to { width: 100%; opacity: 1; }
+}
+
+/* ===== RECIPE LIST PAGE LAYOUT ===== */
+
+/**
+ * Main content wrapper with max-width and centered layout
+ */
+.recipe-list-main {
+  background: var(--bg);
+  min-height: 100vh;
+  padding: 0;
+}
+
+/**
+ * Content container for filters and recipe grid
+ * Maintains max-width and responsive margins
+ */
+.recipe-list-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+/* ===== RECIPE LIST HEADER ===== */
+
+/**
+ * Premium animated header section
+ * Features gradient background with floating animation elements
+ * Uses pseudo-elements for decorative animated orbs
+ */
+.recipe-list-header {
+  background: var(--primary-gradient);
+  padding: 60px var(--space-xl);
+  position: relative;
+  overflow: hidden;
+}
+
+/**
+ * Floating decoration orb - top right
+ * Creates subtle animated background element
+ */
+.recipe-list-header-decor-top {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, #a855f7 0%, transparent 70%);
+  border-radius: 50%;
+  top: -50px;
+  right: 100px;
+  animation: float 8s ease-in-out infinite;
+  z-index: 0;
+}
+
+/**
+ * Floating decoration orb - bottom left
+ * Creates subtle animated background element
+ */
+.recipe-list-header-decor-bottom {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, #0ea5e9 0%, transparent 70%);
+  border-radius: 50%;
+  bottom: -30px;
+  left: 50px;
+  animation: float 10s ease-in-out infinite 1s;
+  z-index: 0;
+}
+
+/**
+ * Header content wrapper
+ * Positioned above floating decoration elements with z-index
+ */
+.recipe-list-header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/**
+ * Main heading in header section
+ * Large responsive text with text shadow for contrast
+ */
+.recipe-list-header-title {
+  margin: 0 0 8px 0;
+  font-size: 3em;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -1px;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/**
+ * Subtitle text below main heading
+ * Lighter font with reduced opacity for hierarchy
+ */
+.recipe-list-header-subtitle {
+  margin: 0;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.9);
+  opacity: 0.95;
+}
+
+/**
+ * Floating animation keyframe
+ * Creates smooth vertical movement effect
+ */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+/* ===== FILTER BAR REDESIGNED ===== */
+
+/**
+ * Main filter bar container with redesigned styling
+ * Uses flexbox for responsive layout of filter options
+ */
+.redesigned-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 3vw, 24px);
+  background: var(--surface);
+  border-radius: 16px;
+  padding: clamp(12px, 4vw, 18px) clamp(16px, 5vw, 32px);
+  margin-bottom: clamp(16px, 5vw, 32px);
+  box-shadow: var(--shadow-sm);
+  flex-wrap: wrap;
+}
+
+/**
+ * Filter group - container for related filter options
+ * Groups difficulty, type, or other filter categories together
+ */
+.filter-group-inline {
+  display: flex;
+  gap: clamp(6px, 2vw, 8px);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/**
+ * Filter label text above buttons
+ * Identifies the filter category (Difficulty, Type, etc.)
+ */
+.filter-label-inline {
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-size: clamp(12px, 3vw, 14px);
+}
+
+/**
+ * Pill-shaped filter button styling
+ * Base state for unselected buttons
+ */
+.pill-filter {
+  border: none;
+  border-radius: 999px;
+  padding: clamp(4px, 1.5vw, 6px) clamp(10px, 3vw, 18px);
+  background: rgba(124, 58, 237, 0.08);
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+  font-size: clamp(12px, 2.5vw, 15px);
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+/**
+ * Active state for pill-shaped filter buttons
+ * Shows primary gradient background when selected
+ */
+.pill-filter.active {
+  background: var(--primary-gradient);
+  color: #fff;
+}
+
+/**
+ * Difficulty filter button active state
+ * Purple/violet color scheme
+ */
+/* Parent styling based on child state handled by individual pill-filter classes */
+
+/**
+ * Vegetarian filter button styling
+ * Uses green color scheme for vegetarian indicators
+ */
+.pill-filter-veg {
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.pill-filter-veg.active {
+  background: var(--success-gradient);
+  color: #fff;
+}
+
+/* ===== RECIPE TABS AND SEARCH ===== */
+
+/**
+ * Modern tabs container with search integration
+ * Flexible layout for responsive tab and search arrangement
+ */
+.modern-tabs-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+/**
+ * Tab buttons wrapper
+ * Flex container for tab navigation buttons
+ */
+.modern-tabs-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/**
+ * Search input wrapper with clear functionality
+ * Flex container for search field and clear button
+ */
+.modern-tabs-search {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+/**
+ * Recipe search input field
+ * Responsive sizing with responsive padding and border
+ */
+.recipe-search-input {
+  padding: clamp(6px, 2vw, 10px) clamp(12px, 4vw, 16px);
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  font-size: clamp(12px, 3vw, 14px);
+  outline: none;
+  background: var(--surface);
+  color: var(--text);
+  min-width: min(200px, 35vw);
+  width: 100%;
+  max-width: 280px;
+  box-shadow: var(--shadow-xs);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.recipe-search-input:focus {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-sm);
+}
+
+/**
+ * Clear search button
+ * Positioned absolutely within search container
+ * Shows only when search term exists
+ */
+.recipe-search-clear {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 1.3em;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 50%;
+  transition: background 0.2s, color 0.2s;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.recipe-search-clear:hover {
+  background: var(--gray-100);
+  color: var(--text);
+}
+
+/* ===== SORT OPTIONS ===== */
+
+/**
+ * Sort controls container
+ * Linear layout for sort label and option buttons
+ */
+.sort-controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  align-items: center;
+}
+
+/**
+ * Sort label text
+ * Identifies the sort functionality
+ */
+.sort-label {
+  font-weight: 600;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+/**
+ * Sort option button styling
+ * Base unselected state with border
+ */
+.sort-option-btn {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 14px;
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+  box-shadow: none;
+}
+
+/**
+ * Active/selected sort option button
+ * Shows with primary gradient and white text
+ */
+.sort-option-btn.active {
+  border: none;
+  background: var(--primary-gradient);
+  color: #fff;
+  font-weight: 600;
+  box-shadow: var(--shadow-sm);
+}
+
+.sort-option-btn:hover:not(.active) {
+  border-color: var(--primary);
+  background: var(--gray-50);
+}
+
+/* ===== RESPONSIVE BREAKPOINTS ===== */
+
+@media (max-width: 768px) {
+  .recipe-list-header {
+    padding: 40px var(--space-md);
+  }
+  
+  .recipe-list-header-title {
+    font-size: 2em;
+  }
+  
+  .recipe-list-header-subtitle {
+    font-size: 14px;
+  }
+  
+  .modern-tabs-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .modern-tabs-buttons {
+    flex: 1 1 100%;
+  }
+  
+  .modern-tabs-search {
+    flex: 1 1 100%;
+  }
+  
+  .recipe-search-input {
+    max-width: 100%;
+  }
+}

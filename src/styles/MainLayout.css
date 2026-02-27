@@ -1,0 +1,71 @@
+/* Premium Main Layout - Elegant & Responsive */
+
+/* Root layout */
+.main-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg);
+  transition: background var(--duration-300) var(--ease-smooth);
+}
+
+/* Overlay */
+.layout-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 20, 16, 0.4);
+  z-index: 30; /* below sidebar (40) */
+  animation: fadeInOverlay 0.3s var(--ease-smooth);
+  backdrop-filter: blur(6px);
+}
+.layout-overlay.active { display: block; }
+
+@keyframes fadeInOverlay {
+  from { opacity: 0; backdrop-filter: blur(0px); }
+  to   { opacity: 1; backdrop-filter: blur(6px); }
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-left: 0; /* default: no reservation */
+  margin-top: var(--header-height);
+  overflow-y: auto;
+  transition: all var(--duration-300) var(--ease-smooth);
+  background: var(--bg);
+  position: relative;
+}
+
+/* If you wrap page content: */
+.main-content-inner {
+  flex: 1;
+  padding: 2.5rem var(--space-lg);
+  max-width: var(--max-width);
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+  animation: slideInUp var(--duration-400) var(--ease-smooth);
+}
+@keyframes slideInUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Desktop: ALWAYS reserve sidebar width so content never sits under it */
+@media (min-width: 769px) {
+  .main-content { margin-left: 260px; } /* ← key line */
+
+  /* (No need to tie this to .sidebar-open; the sidebar is visible by design on desktop) */
+}
+
+/* Mobile: content is full width; sidebar overlays */
+@media (max-width: 768px) {
+  .main-content { margin-left: 0; margin-top: var(--header-height); }
+  .main-content-inner { padding: var(--space-lg) var(--space-md); }
+}
+@media (max-width: 480px) {
+  .main-content-inner { padding: var(--space-md); }
+}
+
+/* Dark mode */
+html.dark .main-layout { background: var(--bg); }
+html.dark .main-content { background: var(--bg); }

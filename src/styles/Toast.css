@@ -1,0 +1,119 @@
+/* Professional Toast Notifications - Production Grade */
+.toast-container {
+  position: fixed;
+  right: var(--space-lg);
+  bottom: var(--space-lg);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  pointer-events: none;
+}
+
+.toast {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--text);
+  padding: 14px 18px;
+  border-radius: 1rem;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.15);
+  transform-origin: bottom right;
+  opacity: 0;
+  transform: translateY(12px) scale(0.98);
+  transition: all var(--duration-300) var(--ease-smooth);
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  min-width: 300px;
+  max-width: 450px;
+  word-break: break-word;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 500;
+  animation: slideIn var(--duration-300) var(--ease-spring) forwards;
+  border-left: 4px solid transparent;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.6);
+}
+
+html.dark .toast {
+  background: rgba(30, 34, 48, 0.8);
+  border-color: rgba(42, 50, 65, 0.6);
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(16px) scale(0.96) rotateZ(-2deg); }
+  to { opacity: 1; transform: translateY(0) scale(1) rotateZ(0); }
+}
+
+.toast.success { 
+  border-left-color: var(--success);
+}
+.toast.success::before {
+  content: '✓';
+  color: var(--success);
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.toast.error { 
+  border-left-color: var(--error);
+}
+.toast.error::before {
+  content: '✕';
+  color: var(--error);
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.toast.warning { 
+  border-left-color: var(--warning);
+}
+.toast.warning::before {
+  content: '⚠';
+  color: var(--warning);
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.toast.info { 
+  border-left-color: var(--info);
+}
+.toast.info::before {
+  content: 'ℹ';
+  color: var(--info);
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.toast-close {
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity var(--duration-150);
+  margin-left: auto;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.toast-close:hover {
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .toast-container {
+    right: var(--space-md);
+    bottom: var(--space-md);
+    left: var(--space-md);
+  }
+
+  .toast {
+    min-width: unset;
+    max-width: 100%;
+  }
+}

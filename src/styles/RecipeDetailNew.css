@@ -1,0 +1,603 @@
+/* Recipe Detail - Two Row Layout with Hero + Cards */
+
+/* ROW 1: Hero Section */
+.rd-hero-row {
+  background: var(--bg);
+  padding: var(--space-xl) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.rd-hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 40px;
+  gap: var(--space-xl);
+  align-items: center;
+  position: relative;
+}
+
+/* Left: Hero Image */
+.rd-hero-image {
+  width: 100%;
+  aspect-ratio: 4/3;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.rd-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Right: Hero Content */
+.rd-hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-base);
+}
+
+.rd-hero-title {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 900;
+  letter-spacing: -1px;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.rd-hero-desc {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  max-width: 55ch;
+}
+
+/* Meta Badges */
+.rd-meta-badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: var(--space-sm) 0;
+}
+
+.rd-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.rd-badge--easy {
+  background: rgba(34, 197, 94, 0.15);
+  color: #22c55e;
+}
+
+.rd-badge--medium {
+  background: rgba(250, 204, 21, 0.15);
+  color: #facc15;
+}
+
+.rd-badge--hard {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+}
+
+.rd-badge--info {
+  background: var(--primary-bg);
+  color: var(--primary);
+}
+
+/* Action Buttons */
+.rd-hero-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.rd-action-btn {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rd-action-btn:hover {
+  border-color: var(--primary);
+  background: var(--primary-bg);
+  color: var(--primary);
+}
+
+.rd-action-btn.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.rd-action-btn--primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.rd-action-btn--primary:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+/* Vertical Accent Line */
+.rd-hero-accent {
+  width: 4px;
+  height: 100%;
+  background: var(--primary-gradient);
+  border-radius: 2px;
+  min-height: 200px;
+}
+
+/* ROW 2: Content Cards */
+.rd-content-row {
+  background: var(--bg);
+  padding: var(--space-3xl) 0;
+}
+
+.rd-content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--space-xl);
+}
+
+/* Card Styling */
+.rd-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+}
+
+.rd-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary);
+}
+
+.rd-card h2 {
+  margin: 0 0 var(--space-md) 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.rd-card h4 {
+  margin: 0 0 var(--space-md) 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* Card Header */
+.rd-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: var(--space-md);
+}
+
+.rd-card-header h2 {
+  margin: 0;
+  flex: 1;
+}
+
+/* Copy Button */
+.rd-copy-btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.rd-copy-btn:hover {
+  border-color: var(--primary);
+  background: var(--primary-bg);
+  color: var(--primary);
+}
+
+/* Card Action Button */
+.rd-card-action-btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: var(--primary-gradient);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.rd-card-action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Ingredients Section */
+.rd-ingredients-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rd-ingredient-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.rd-ingredient-item:last-child {
+  border-bottom: none;
+}
+
+.rd-ingredient-qty {
+  font-weight: 600;
+  color: var(--primary);
+  min-width: 60px;
+  text-align: right;
+}
+
+.rd-ingredient-name {
+  font-weight: 500;
+  color: var(--text);
+  flex: 1;
+}
+
+.rd-ingredient-note {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+/* Steps Section */
+.rd-steps-list {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.rd-step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  background: var(--surface-alt);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  transition: all 0.2s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.rd-step-item:hover {
+  background: var(--primary-bg);
+  border-color: var(--primary);
+}
+
+.rd-step-number {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--primary-gradient);
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 0.9rem;
+}
+
+.rd-step-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.rd-step-text {
+  margin: 0;
+  color: var(--text);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.rd-step-timer {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 4px 8px;
+  background: var(--border);
+  border-radius: 4px;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.rd-step-edit-btn {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: none;
+  background: var(--primary-bg);
+  color: var(--primary);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.rd-step-edit-btn:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* Nutrition Section */
+.rd-nutrition-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  width: 100%;
+}
+
+.rd-nutrition-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px;
+  background: var(--surface-alt);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.rd-nutrition-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.rd-nutrition-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .rd-hero-container {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    justify-items: center;
+  }
+
+  .rd-hero-image {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .rd-hero-content {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+  }
+
+  .rd-hero-accent {
+    display: none;
+  }
+
+  .rd-content-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .rd-hero-row {
+    padding: var(--space-lg) 0;
+  }
+
+  .rd-hero-container {
+    padding: 0 var(--space-base);
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .rd-hero-image {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .rd-hero-content {
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .rd-hero-title {
+    font-size: 1.8rem;
+  }
+
+  .rd-hero-actions {
+    justify-content: center;
+  }
+
+  .rd-content-row {
+    padding: var(--space-xl) 0;
+  }
+
+  .rd-content-container {
+    padding: 0 var(--space-base);
+    gap: var(--space-lg);
+    justify-items: center;
+  }
+
+  .rd-card {
+    padding: var(--space-md);
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .rd-nutrition-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rd-steps-list {
+    width: 100%;
+  }
+
+  .rd-step-item {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .rd-ingredient-qty {
+    text-align: left;
+  }
+}
+
+/* Dark Mode */
+html.dark .rd-hero-row,
+html.dark .rd-content-row {
+  background: var(--bg);
+}
+
+html.dark .rd-card {
+  background: var(--surface);
+  border-color: var(--border);
+}
+
+html.dark .rd-step-item {
+  background: var(--surface-alt);
+  border-color: var(--border);
+}
+
+html.dark .rd-step-item:hover {
+  background: var(--primary-bg);
+  border-color: var(--primary);
+}
+
+html.dark .rd-nutrition-cell {
+  background: var(--surface-alt);
+  border-color: var(--border);
+}
+
+html.dark .rd-action-btn {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+html.dark .rd-action-btn:hover {
+  border-color: var(--primary);
+  background: var(--primary-bg);
+  color: var(--primary);
+}
+
+
+/* ===============================
+   ERROR CARD (Load / Fetch Failure)
+   Matches new recipe detail theme
+   =============================== */
+
+.rd-error-card {
+  max-width: 620px;
+  margin: 4rem auto;
+  background: var(--surface);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-xl);
+  padding: var(--space-xl);
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+  animation: fadeIn 0.3s ease;
+}
+
+.rd-error-emoji {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.rd-error-title {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.rd-error-message {
+  margin: 0.5rem 0 1.5rem 0;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+/* Actions */
+.rd-actions {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+/* Button — matches theme */
+.rd-btn-primary {
+  background: var(--primary-gradient);
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.18s, box-shadow 0.18s;
+}
+
+.rd-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
